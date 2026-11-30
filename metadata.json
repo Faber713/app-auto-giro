@@ -1,0 +1,6 @@
+{
+  "name": "AutoGiro Pós-Venda",
+  "description": "Gestão de pós-venda, retenção de clientes, prontuário digital e lembretes preventivos inteligentes para oficinas mecânicas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
